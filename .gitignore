@@ -1,0 +1,16 @@
+# Runtime and large formal action-library resources
+/library/**
+!/library/
+!/library/.gitkeep
+
+# Local checkpoints and reports
+/outputs/*.json
+!/outputs/
+!/outputs/.gitkeep
+
+# OS/editor/transient files
+.DS_Store
+*.log
+/tmp/
+__pycache__/
+*.pyc

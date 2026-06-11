@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "pipeline_root": "/Volumes/MacSSD/data/ue_exports/PTKR_AssetExportTest/ue_asset_group_bake_pipeline",
+  "archive_root": "/Volumes/MacSSD/data/ue_exports/PTKR_AssetExportTest/ue_asset_group_bake_pipeline/output/production_full_usable_export_01/experimental_preview_archive_01",
+  "formal_project": {
+    "name": "ptkr_action_library_formal_20260611_01",
+    "root": "/Volumes/MacSSD/data/ue_exports/PTKR_ActionLibrary/library",
+    "canvas_width_px": 640,
+    "canvas_height_px": 480,
+    "ground_anchor_screen_y": 375
+  },
+  "sources": [
+    {
+      "source_key": "full12_live_10_project",
+      "kind": "infantry_full12",
+      "source_url": "http://127.0.0.1:8769/experimental_preview_archive_01/full_12fps_10_project_append_20260610_01/live_index.html",
+      "source_root": "/Volumes/MacSSD/data/ue_exports/PTKR_AssetExportTest/ue_asset_group_bake_pipeline/output/production_full_usable_export_01/experimental_preview_archive_01/full_12fps_10_project_append_20260610_01",
+      "builder_script": "/Volumes/MacSSD/data/ue_exports/PTKR_ActionLibrary/scripts/support/build_full12_live_index_with_fixed_three_project.py",
+      "notes": "10 项 full_12fps live 结果，1729/1729 rendered，包含修复后的 SpearShield_AnimSet、EssentialSpearShieldAnimations、EssentialSwordShieldAnimationPack。"
+    },
+    {
+      "source_key": "mounted_spear_selected_315_inplace_dedup",
+      "kind": "mounted_spear_16fps",
+      "source_url": "http://127.0.0.1:8769/experimental_preview_archive_01/mounted_spear_anchor_preview_selected_446_16fps_inplace_dedup_20260609_01/index.html",
+      "source_root": "/Volumes/MacSSD/data/ue_exports/PTKR_AssetExportTest/ue_asset_group_bake_pipeline/output/production_full_usable_export_01/experimental_preview_archive_01/mounted_spear_anchor_preview_selected_446_16fps_inplace_dedup_20260609_01",
+      "manifest": "/Volumes/MacSSD/data/ue_exports/PTKR_AssetExportTest/ue_asset_group_bake_pipeline/output/production_full_usable_export_01/experimental_preview_archive_01/mounted_spear_anchor_preview_selected_446_16fps_inplace_dedup_20260609_01/preview_manifest.json",
+      "notes": "mounted spear selected 446 的 inplace/root dedup 页面，正式库重落盘为相对路径。"
+    }
+  ],
+  "library_tags": {
+    "mounted_combo_roles": [
+      "lancer",
+      "horse_archer",
+      "scout",
+      "heavy_cavalry"
+    ],
+    "ai_custom_action_statuses": [
+      "planned",
+      "prompted",
+      "generated",
+      "approved",
+      "rejected"
+    ]
+  }
+}

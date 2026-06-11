@@ -1,0 +1,15 @@
+{
+  "three_project_fixed_640x480_anchor375": {
+    "description": "SpearShield_AnimSet + Essential 两包专项修复渲染。项目特定，不作为所有项目默认。",
+    "script": "/Volumes/MacSSD/data/ue_exports/PTKR_ActionLibrary/scripts/support/render_three_project_fixed_uniform_cap.py",
+    "args": []
+  },
+  "library_from_existing_verified_media": {
+    "description": "正式动作库当前采用已验证 GIF/FBX 入库，不重新渲染。",
+    "script": "/Volumes/MacSSD/data/ue_exports/PTKR_ActionLibrary/scripts/pipeline/03_build_action_library.py",
+    "args": [
+      "--config",
+      "/Volumes/MacSSD/data/ue_exports/PTKR_ActionLibrary/config/action_library_sources_20260611.json"
+    ]
+  }
+}

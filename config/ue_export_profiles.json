@@ -1,0 +1,16 @@
+{
+  "_defaults": {
+    "unreal_editor_cmd": "/Volumes/MacSSD/Applications/UE_5.3/Engine/Binaries/Mac/UnrealEditor-Cmd",
+    "uproject": "/Volumes/MacSSD/data/ue_projects/PTKR_AssetExportTest/PTKR_AssetExportTest.uproject"
+  },
+  "ptkr_asset_export_test_existing_sources": {
+    "description": "项目现有历史源的 UE->FBX 导出入口。正式库当前复用已确认 FBX；新增导出时在 ue_python_script 中接入 UE 真值脚本。",
+    "ue_python_script": "/Volumes/MacSSD/data/ue_exports/PTKR_ActionLibrary/scripts/ue/export_actions_to_fbx_ue.py",
+    "args": []
+  },
+  "essential_shield_special_case_archived": {
+    "description": "Essential 两包盾修复专项历史脚本已归档，不作为通用入口。需要复跑时先复制到 scripts/ue 并改成 profile。",
+    "ue_python_script": "/Volumes/MacSSD/data/ue_exports/PTKR_ActionLibrary/archive/scripts_20260611_044613/export_essential_two_shield_only_socket_then_relative_v02_ue.py",
+    "args": []
+  }
+}
